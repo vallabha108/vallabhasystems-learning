@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vallabha Systems Learning &mdash; AI Engineering and Quantum Computing courses</title>
-  <meta name="description" content="Two courses for engineers from Vallabha Systems: AI Engineering, from prompt to production, and Quantum Computing, from zero to qubits. Taught by Dr. Premnath Narayanan, PhD.">
+  <meta name="description" content="Two courses for engineers from Vallabha Systems: AI Engineering, from prompt to production, and Quantum Computing, from zero to qubits. Classroom training for corporates and custom courses, built and hosted for you.">
   <link rel="canonical" href="https://learn.vallabhasystems.com/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Vallabha Systems Learning">
@@ -128,15 +128,26 @@
     .stat b { display: block; font-size: 1.3rem; color: var(--navy); line-height: 1.2; }
     .stat span { font-size: 0.75rem; color: var(--gray); }
     .modules-title { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; color: var(--navy); margin-bottom: 0.5rem; }
-    .modules { list-style: none; counter-reset: mod; margin-bottom: 1.5rem; }
-    .modules li {
-      counter-increment: mod; display: flex; align-items: baseline; gap: 0.75rem;
-      padding: 0.45rem 0; border-bottom: 1px solid var(--light-gray); font-size: 0.93rem; color: var(--charcoal);
+    .modules-title span { text-transform: none; letter-spacing: 0; font-weight: 400; color: var(--gray); margin-left: 0.4rem; }
+    .modules { list-style: none; margin-bottom: 1.5rem; }
+    .modules > li { border-bottom: 1px solid var(--light-gray); }
+    .modules > li:last-child { border-bottom: 0; }
+    .modules summary {
+      display: flex; align-items: baseline; gap: 0.75rem; padding: 0.5rem 0; cursor: pointer; list-style: none;
+      font-size: 0.93rem; color: var(--charcoal);
     }
-    .modules li:last-child { border-bottom: 0; }
-    .modules li::before { content: counter(mod); flex: none; width: 1.4rem; font-weight: 700; color: var(--cyan); }
-    .course.quantum .modules li::before { color: var(--teal); }
-    .modules li small { margin-left: auto; padding-left: 0.5rem; color: var(--gray); font-size: 0.78rem; white-space: nowrap; }
+    .modules summary::-webkit-details-marker { display: none; }
+    .modules summary::after { content: "+"; flex: none; width: 1rem; text-align: right; color: var(--teal); font-weight: 700; }
+    .modules details[open] summary::after { content: "\2212"; }
+    .modules summary:hover { color: var(--teal); }
+    .modules .mn { flex: none; width: 1.4rem; font-weight: 700; color: var(--cyan); }
+    .modules .intro summary { color: var(--gray); font-style: italic; }
+    .modules .intro summary::before { content: "0"; flex: none; width: 1.4rem; font-weight: 700; font-style: normal; color: var(--light-gray); }
+    .course.quantum .modules .mn { color: var(--teal); }
+    .modules summary small { margin-left: auto; padding-left: 0.5rem; color: var(--gray); font-size: 0.78rem; white-space: nowrap; font-style: normal; }
+    .modules details ul { list-style: none; padding: 0 0 0.75rem 2.15rem; }
+    .modules details ul li { font-size: 0.86rem; color: var(--gray); padding: 0.18rem 0; }
+    .modules details ul li b { color: var(--navy); font-weight: 700; margin-right: 0.35rem; }
     .course .note { font-size: 0.88rem; color: var(--gray); margin-bottom: 1.5rem; }
     .facts { list-style: none; margin-bottom: 1.75rem; display: grid; gap: 0.55rem; }
     .facts li { position: relative; padding-left: 1.2rem; font-size: 0.9rem; color: var(--gray); line-height: 1.55; }
@@ -144,6 +155,22 @@
     .course.quantum .facts li::before { background: var(--teal); }
     .facts b { color: var(--navy); }
     .course .cta { margin-top: auto; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+    /* ── Films ── */
+    .films { display: grid; grid-template-columns: 1fr 1fr; gap: 1.75rem; }
+    .film { background: var(--white); border: 1px solid var(--light-gray); border-top: 4px solid var(--cyan); border-radius: 12px; padding: 1.75rem; display: flex; flex-direction: column; }
+    .film.quantum { border-top-color: var(--teal); }
+    .film-tag { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--teal); margin-bottom: 0.4rem; }
+    .film h3 { color: var(--navy); font-size: 1.3rem; line-height: 1.3; margin-bottom: 0.4rem; }
+    .film > p { color: var(--gray); font-size: 0.93rem; margin-bottom: 1.1rem; }
+    .film video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; }
+    .film-meta { font-size: 0.8rem; color: var(--gray); margin: 0.5rem 0 1.25rem; }
+    .short { margin-top: auto; display: flex; gap: 1.1rem; align-items: center; background: var(--off-white); border-radius: 10px; padding: 0.9rem; }
+    .short video { flex: none; width: 112px; aspect-ratio: 4 / 5; border-radius: 8px; }
+    .short strong { display: block; color: var(--navy); font-size: 0.95rem; margin-bottom: 0.2rem; }
+    .short span { display: block; color: var(--gray); font-size: 0.85rem; line-height: 1.5; margin-bottom: 0.45rem; }
+    .short a { color: var(--teal); font-weight: 700; font-size: 0.88rem; text-decoration: none; }
+    .short a:hover { color: var(--cyan); }
 
     /* ── Comparison ── */
     .compare-wrap { overflow-x: auto; border: 1px solid var(--light-gray); border-radius: 12px; background: var(--white); }
@@ -172,13 +199,22 @@
     section.org { background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%); color: var(--white); }
     .org .section-label { color: var(--cyan); }
     .org .section-title { color: var(--white); }
-    .org-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 3rem; align-items: center; }
-    .org-grid p { color: rgba(255,255,255,0.85); }
-    .org-box { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 12px; padding: 2rem; }
+    .org-lead { max-width: 760px; color: rgba(255,255,255,0.85); margin-bottom: 2.5rem; font-size: 1.05rem; }
+    .org-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-bottom: 2rem; }
+    .org-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 12px; padding: 1.75rem; }
+    .org-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 10px; background: rgba(0,186,212,0.15); border: 1px solid rgba(0,186,212,0.45); color: var(--cyan); font-weight: 700; margin-bottom: 1rem; }
+    .org-card h3 { color: var(--white); font-size: 1.15rem; line-height: 1.3; margin-bottom: 0.6rem; }
+    .org-card p { color: rgba(255,255,255,0.8); font-size: 0.93rem; }
+    .org-foot { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: center; margin-bottom: 1.75rem; }
+    .org-list { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .org-list li { font-size: 0.85rem; color: var(--white); border: 1px solid rgba(0,186,212,0.5); border-radius: 99px; padding: 0.3rem 0.9rem; }
+    .org-box { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.14); border-radius: 12px; padding: 1.5rem 1.75rem; }
     .org-box strong { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--cyan); margin-bottom: 0.25rem; }
     .org-box a { color: var(--white); text-decoration: none; font-size: 1.05rem; overflow-wrap: anywhere; }
     .org-box a:hover { color: var(--cyan); }
     .org-box div + div { margin-top: 1.1rem; }
+    .org-note { color: rgba(255,255,255,0.8); max-width: 760px; margin-bottom: 1.5rem; }
+    .org-note a { color: var(--cyan); }
 
     /* ── Footer ── */
     footer { background: var(--navy); text-align: center; padding: 1.5rem 2rem; color: rgba(255,255,255,0.6); font-size: 0.8rem; border-top: 1px solid rgba(255,255,255,0.05); }
@@ -188,7 +224,8 @@
 
     /* ── Responsive ── */
     @media (max-width: 900px) {
-      .hero-inner, .courses, .instructor, .org-grid { grid-template-columns: 1fr; gap: 2.25rem; }
+      .hero-inner, .courses, .instructor, .films, .org-cards, .org-foot { grid-template-columns: 1fr; gap: 2.25rem; }
+      .org-cards { gap: 1rem; }
       .features { grid-template-columns: 1fr 1fr; }
     }
     @media (max-width: 768px) {
@@ -221,9 +258,10 @@
       <a href="/" class="nav-logo" aria-label="Vallabha Systems Learning home"><svg class="nav-mark" viewBox="3 5 58 53" aria-hidden="true"><path d="M21.5 20 C22.6 32 23.8 44 25 54 C28.5 40 34.5 23 42 13.5 C46.5 7.8 53 6.5 56.5 11 C59.5 15 59 21 56.8 26" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 21 C20.6 17.4 17.6 13.2 13 13.4 C10.4 13.5 8.4 15 5.6 17.4 C8.8 17.4 10.4 19 12 20.6 C14.8 23.4 18.6 21.8 22 21 Z" fill="#00BAD4"/><circle cx="49.4" cy="19.6" r="4.3" fill="none" stroke="#00BAD4" stroke-width="1.9" stroke-dasharray="1.126 1.126"/><circle cx="49.4" cy="19.6" r="1.7" fill="#00BAD4"/></svg>Vallabha<span>Systems</span><small>Learning</small></a>
       <ul class="nav-links">
         <li class="keep"><a href="#courses">Courses</a></li>
+        <li class="hide-sm"><a href="#films">Watch</a></li>
         <li class="hide-sm"><a href="#compare">Which course?</a></li>
         <li><a href="#instructor">Instructor</a></li>
-        <li><a href="#organisations">For teams</a></li>
+        <li><a href="#organisations">For organisations</a></li>
         <li class="hide-sm"><a href="https://consultancy.vallabhasystems.com/">Consultancy</a></li>
         <li class="keep"><a href="https://vallabhasystems.com/">Company</a></li>
       </ul>
@@ -257,6 +295,11 @@
           <a class="hero-path" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">
             <div class="num">Q</div>
             <div><strong>Quantum Computing</strong><span class="sub">From zero to qubits &middot; ready, in review</span></div>
+            <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="hero-path" href="#organisations">
+            <div class="num">+</div>
+            <div><strong>For organisations</strong><span class="sub">Classroom training &middot; custom courses, hosted</span></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -293,16 +336,17 @@
               <div class="stat"><b>~59</b><span>hours</span></div>
               <div class="stat"><b>7</b><span>layers</span></div>
             </div>
-            <div class="modules-title">The learning path</div>
+            <div class="modules-title">All 34 lessons <span>open a module to see its lessons</span></div>
             <ol class="modules">
-              <li>AI Engineering Foundations <small>Foundations</small></li>
-              <li>Generative Model Architecture <small>Think</small></li>
-              <li>Context Engineering, RAG &amp; MCP <small>Ground</small></li>
-              <li>AI Agents <small>Act</small></li>
-              <li>Fine-tuning &amp; Local Models <small>Adapt</small></li>
-              <li>Harness Engineering <small>Run</small></li>
-              <li>AI Evals, Observability &amp; Monitoring <small>Measure</small></li>
-              <li>AI Security &amp; Safety <small>Protect</small></li>
+              <li class="intro"><details><summary>Introduction <small>Start here</small></summary><ul><li>Welcome to the Program: why it exists, how it is organised, and your instructor</li></ul></details></li>
+              <li><details><summary><span class="mn">1</span>AI Engineering Foundations <small>Foundations</small></summary><ul><li><b>1.1</b> AI Engineering Foundations</li></ul></details></li>
+              <li><details><summary><span class="mn">2</span>Generative Model Architecture <small>Think</small></summary><ul><li><b>2.1</b> Generative Model Architecture</li><li><b>2.2</b> How an LLM Is Trained</li><li><b>2.3</b> Closed, Open Weights, Open Source</li></ul></details></li>
+              <li><details><summary><span class="mn">3</span>Context Engineering, RAG &amp; MCP <small>Ground</small></summary><ul><li><b>3.1</b> Context Engineering</li><li><b>3.2</b> RAG Fundamentals</li><li><b>3.3</b> Model Context Protocol (MCP)</li></ul></details></li>
+              <li><details><summary><span class="mn">4</span>AI Agents <small>Act</small></summary><ul><li><b>4.1</b> From LLM to agent: tools and the loop</li><li><b>4.2</b> How agents reason and plan</li><li><b>4.3</b> Agent frameworks: one agent, five ways</li><li><b>4.4</b> Multi-agent design patterns</li></ul></details></li>
+              <li><details><summary><span class="mn">5</span>Fine-tuning &amp; Local Models <small>Adapt</small></summary><ul><li><b>5.1</b> When fine-tuning pays off, and when it does not</li><li><b>5.2</b> LoRA and QLoRA: tuning on one GPU</li><li><b>5.3</b> Beyond examples: preferences, rewards and distillation</li><li><b>5.4</b> Running models locally</li></ul></details></li>
+              <li><details><summary><span class="mn">6</span>Harness Engineering <small>Run</small></summary><ul><li><b>6.1</b> What a harness is</li><li><b>6.2</b> Long-running work</li><li><b>6.3</b> Limits, permissions and sandboxes</li><li><b>6.4</b> Harness engineering in practice</li></ul></details></li>
+              <li><details><summary><span class="mn">7</span>AI Evals, Observability &amp; Monitoring <small>Measure</small></summary><ul><li><b>7.1</b> What to measure</li><li><b>7.2</b> LLM-as-a-judge</li><li><b>7.3</b> Observability and monitoring</li><li><b>7.4</b> Production eval loops</li><li><b>7.5</b> Evaluate the whole system</li><li><b>7.6</b> Harder cases: conversations, agents and live checks</li><li><b>7.7</b> A readiness and security scale for autonomous functions</li></ul></details></li>
+              <li><details><summary><span class="mn">8</span>AI Security &amp; Safety <small>Protect</small></summary><ul><li><b>8.1</b> What can go wrong: chat, workflow, agent</li><li><b>8.2</b> Prompt injection and other attacks</li><li><b>8.3</b> Defences that hold: chat, workflow, agent</li><li><b>8.4</b> Guardrails: input, output, tools</li><li><b>8.5</b> Personal data and privacy</li><li><b>8.6</b> Red-team it, then release it</li><li><b>8.7</b> AI rules around the world</li><li><b>8.8</b> The readiness and security scale in practice</li></ul></details></li>
             </ol>
             <ul class="facts">
               <li><b>18 hands-on lab videos</b> walk you through the labs on a real computer.</li>
@@ -312,7 +356,7 @@
             </ul>
             <div class="cta">
               <a class="btn" href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">Try it free &rarr;</a>
-              <a class="btn outline" href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">Watch the introduction (4:45)</a>
+              <a class="btn outline" href="#films">Watch in 5 minutes</a>
             </div>
           </article>
 
@@ -335,26 +379,80 @@
               <div class="stat"><b>~56</b><span>hours</span></div>
               <div class="stat"><b>12</b><span>labs</span></div>
             </div>
-            <div class="modules-title">The learning path</div>
+            <div class="modules-title">All 37 lessons <span>open a module to see its lessons</span></div>
             <ol class="modules">
-              <li>Quantum Computing, the Big Picture</li>
-              <li>The Maths You Need</li>
-              <li>Qubits, Gates and Circuits</li>
-              <li>Quantum Algorithms and Their Limits</li>
-              <li>Real Machines and Noise</li>
-              <li>Error Correction and Fault Tolerance</li>
-              <li>Simulation, Optimisation and Machine Learning</li>
-              <li>Quantum-Safe Security, Networks, Sensing and Your Next Step</li>
+              <li><details><summary><span class="mn">1</span>Quantum Computing, the Big Picture <small>~4 h</small></summary><ul><li><b>1.1</b> What a Quantum Computer Is, and Is Not</li><li><b>1.2</b> How They Are Built, and Where They Stand</li><li><b>1.3</b> Why It Matters Now: Uses, and the Threat to Encryption</li></ul></details></li>
+              <li><details><summary><span class="mn">2</span>The Maths You Need <small>~5 h</small></summary><ul><li><b>2.1</b> Python, Bits and Probability</li><li><b>2.2</b> Vectors and Complex Numbers</li><li><b>2.3</b> Matrices as Actions</li><li><b>2.4</b> Tensor Products and the Rules of Quantum Mechanics</li></ul></details></li>
+              <li><details><summary><span class="mn">3</span>Qubits, Gates and Circuits <small>~7 h</small></summary><ul><li><b>3.1</b> One Qubit and the Bloch Sphere</li><li><b>3.2</b> Gates and Interference</li><li><b>3.3</b> Two Qubits, Entanglement and the Bell Test</li><li><b>3.4</b> No-Cloning, Superdense Coding and Teleportation</li><li><b>3.5</b> Mixed States: When You Do Not Know, or Cannot Know</li></ul></details></li>
+              <li><details><summary><span class="mn">4</span>Quantum Algorithms and Their Limits <small>~7 h</small></summary><ul><li><b>4.1</b> Oracles, and the First Quantum Algorithms</li><li><b>4.2</b> Grover&rsquo;s Search</li><li><b>4.3</b> The Quantum Fourier Transform and Phase Estimation</li><li><b>4.4</b> Shor&rsquo;s Algorithm</li><li><b>4.5</b> What Quantum Computers Cannot Do</li></ul></details></li>
+              <li><details><summary><span class="mn">5</span>Real Machines and Noise <small>~7 h</small></summary><ul><li><b>5.1</b> The Software Stack</li><li><b>5.2</b> Inside the Hardware</li><li><b>5.3</b> Noise and Benchmarks</li><li><b>5.4</b> Error Suppression and Mitigation</li><li><b>5.5</b> Hybrid Work: CPUs, GPUs, Quantum Processors and Supercomputers</li></ul></details></li>
+              <li><details><summary><span class="mn">6</span>Error Correction and Fault Tolerance <small>~5 h</small></summary><ul><li><b>6.1</b> The Repetition Code</li><li><b>6.2</b> Stabilisers and the Surface Code</li><li><b>6.3</b> Logical Qubits and Fault Tolerance</li><li><b>6.4</b> How Many Qubits Do You Need?</li></ul></details></li>
+              <li><details><summary><span class="mn">7</span>Simulation, Optimisation and Machine Learning <small>~8 h</small></summary><ul><li><b>7.1</b> Simulating Nature</li><li><b>7.2</b> Molecules and VQE</li><li><b>7.3</b> Optimisation: QUBO, QAOA and Quantum Annealing</li><li><b>7.4</b> Quantum Machine Learning, Tested Fairly</li><li><b>7.5</b> Advanced Algorithms, and AI for Quantum</li></ul></details></li>
+              <li><details><summary><span class="mn">8</span>Quantum-Safe Security, Networks, Sensing and Your Next Step <small>~15 h</small></summary><ul><li><b>8.1</b> Post-Quantum Cryptography</li><li><b>8.2</b> The Migration Plan</li><li><b>8.3</b> Quantum Key Distribution and Quantum Networks</li><li><b>8.4</b> Quantum Sensing</li><li><b>8.5</b> Industry, Strategy and Careers</li><li><b>8.6</b> Your Own Project</li></ul></details></li>
             </ol>
             <ul class="facts">
               <li><b>Every module</b> has short videos, pages with small experiments, a hands-on lab, a quiz and expert pointers.</li>
               <li><b>No quantum computer needed:</b> all labs run on a simulator in your browser.</li>
               <li><b>The course is ready.</b> Quantum computing is a very new topic, so every lesson is reviewed with care before the course opens.</li>
-              <li><b>Want to know when it opens?</b> Ask on the course site and we will write to you.</li>
+              <li><b>Register now</b> and your account is ready the day it opens. The same account already gives you Modules 1 to 3 of AI Engineering.</li>
             </ul>
             <div class="cta">
-              <a class="btn" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">See the course &rarr;</a>
-              <a class="btn outline" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">Watch the introduction (1:48)</a>
+              <a class="btn" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">Register now &rarr;</a>
+              <a class="btn outline" href="#films">Watch in 5 minutes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Films -->
+    <section class="alt" id="films">
+      <div class="section-inner">
+        <div class="section-label">The courses on film</div>
+        <h2 class="section-title">Each course in <strong>five minutes</strong></h2>
+        <p class="section-desc">What you learn, what you build, the hands-on labs and what you need: see for yourself before you start.</p>
+        <div class="films">
+          <article class="film ">
+            <div class="film-tag">AI Engineering</div>
+            <h3>AI Engineering in five minutes</h3>
+            <p>What you learn, what you build, the hands-on labs, the path for your role, and the price.</p>
+            <video controls playsinline preload="none" poster="https://p2p.vallabhasystems.com/images/ai-engineering-five-minutes.jpg" aria-label="Video: AI Engineering in five minutes">
+              <source src="https://p2p.vallabhasystems.com/videos/ai_engineering_in_five_minutes.mp4" type="video/mp4">
+              <a href="https://p2p.vallabhasystems.com/videos/ai_engineering_in_five_minutes.mp4">Download the video</a>
+            </video>
+            <div class="film-meta">4:26 &middot; with subtitles</div>
+            <div class="short">
+              <video controls playsinline preload="none" poster="https://p2p.vallabhasystems.com/images/ai-engineering-60-seconds.jpg" aria-label="Video: AI Engineering in 60 seconds">
+                <source src="https://p2p.vallabhasystems.com/videos/ai_engineering_60_seconds.mp4" type="video/mp4">
+                <a href="https://p2p.vallabhasystems.com/videos/ai_engineering_60_seconds.mp4">Download the video</a>
+              </video>
+              <div>
+                <strong>Short on time? Take the 60 seconds.</strong>
+                <span>AI Engineering in 60 seconds &middot; 0:56, with subtitles. Made for a phone: send it to a colleague.</span>
+                <a href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">Go to the course &rarr;</a>
+              </div>
+            </div>
+          </article>
+          <article class="film quantum">
+            <div class="film-tag">Quantum Computing</div>
+            <h3>Quantum Computing in five minutes</h3>
+            <p>One small experiment, the eight modules, the labs, what you need, and an honest word about what quantum computers can do today.</p>
+            <video controls playsinline preload="none" poster="https://qubits.vallabhasystems.com/images/quantum-five-minutes.jpg" aria-label="Video: Quantum Computing in five minutes">
+              <source src="https://qubits.vallabhasystems.com/videos/quantum_in_five_minutes.mp4" type="video/mp4">
+              <a href="https://qubits.vallabhasystems.com/videos/quantum_in_five_minutes.mp4">Download the video</a>
+            </video>
+            <div class="film-meta">4:08 &middot; with subtitles</div>
+            <div class="short">
+              <video controls playsinline preload="none" poster="https://qubits.vallabhasystems.com/images/quantum-60-seconds.jpg" aria-label="Video: Quantum Computing in 60 seconds">
+                <source src="https://qubits.vallabhasystems.com/videos/quantum_60_seconds.mp4" type="video/mp4">
+                <a href="https://qubits.vallabhasystems.com/videos/quantum_60_seconds.mp4">Download the video</a>
+              </video>
+              <div>
+                <strong>Short on time? Take the 60 seconds.</strong>
+                <span>Quantum Computing in 60 seconds &middot; 0:47, with subtitles. Made for a phone: send it to a colleague.</span>
+                <a href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">Go to the course &rarr;</a>
+              </div>
             </div>
           </article>
         </div>
@@ -362,7 +460,7 @@
     </section>
 
     <!-- Comparison -->
-    <section class="alt" id="compare">
+    <section id="compare">
       <div class="section-inner">
         <div class="section-label">Which course is for you?</div>
         <h2 class="section-title">The two courses <strong>side by side</strong></h2>
@@ -379,7 +477,7 @@
               <tr><th scope="row">Hands-on work</th><td>A lab in your own sandbox for each module, with 18 step-by-step lab videos</td><td>12 labs, all run on a simulator in your browser</td></tr>
               <tr><th scope="row">Paths</th><td>Four role paths: Associate, Developer, Architect and Forward Deployed Engineer</td><td>One path, from the basics to your own capstone project</td></tr>
               <tr><th scope="row">Length</th><td>8 modules, 34 lessons, about 59 hours</td><td>8 modules, 37 lessons, about 56 hours</td></tr>
-              <tr><th scope="row">Availability</th><td>Modules 1 to 3 free now; payment for the full course opens soon</td><td>Ready, and in review before it opens</td></tr>
+              <tr><th scope="row">Availability</th><td>Modules 1 to 3 free now; payment for the full course opens soon</td><td>Ready and in review. Register now and your account is ready when it opens</td></tr>
               <tr><th scope="row">Price</th><td>One payment for the full course: &euro;48, &pound;40, &#8377;4,750 or $50, taxes included</td><td>Announced when the course opens</td></tr>
             </tbody>
           </table>
@@ -388,7 +486,7 @@
     </section>
 
     <!-- How it works -->
-    <section id="how">
+    <section class="alt" id="how">
       <div class="section-inner">
         <div class="section-label">How every course works</div>
         <h2 class="section-title">Learn it, try it, <strong>check it</strong></h2>
@@ -405,7 +503,7 @@
     </section>
 
     <!-- Instructor -->
-    <section class="alt" id="instructor">
+    <section id="instructor">
       <div class="section-inner instructor">
         <div>
           <div class="section-label">Your instructor</div>
@@ -431,23 +529,59 @@
 
     <!-- Organisations -->
     <section class="org" id="organisations">
-      <div class="section-inner org-grid">
-        <div>
-          <div class="section-label">For teams and organisations</div>
-          <h2 class="section-title">Train your whole team</h2>
-          <p>
-            We run both courses for groups, with cohorts that learn together and progress reports for the
-            organisation. Write to us about your team, your goals and your timeline.
-          </p>
-          <p style="margin-top:1rem">
-            Ready to apply AI in your own systems? Our <a href="https://consultancy.vallabhasystems.com/" style="color:var(--cyan)">consultancy</a>
-            designs, builds and evaluates agentic AI solutions with your team, from the first assessment to production.
-          </p>
+      <div class="section-inner">
+        <div class="section-label">For organisations</div>
+        <h2 class="section-title">Training and learning platforms, <strong>built around your team</strong></h2>
+        <p class="org-lead">
+          The two courses on this page are what we do for every client: a clear learning path, expert teaching and
+          hands-on practice, delivered on a platform we build and run. Bring them to your organisation in the
+          classroom, or let us create a course that is entirely your own.
+        </p>
+        <div class="org-cards">
+          <div class="org-card">
+            <div class="org-icon" aria-hidden="true">01</div>
+            <h3>Classroom training for corporates</h3>
+            <p>
+              We run instructor-led classroom training for corporate teams, at your premises or in a live virtual
+              classroom. Each programme is fitted to your people, your systems and your goals, with labs built on
+              your own use cases, so the skills carry straight into the work.
+            </p>
+          </div>
+          <div class="org-card">
+            <div class="org-icon" aria-hidden="true">02</div>
+            <h3>Custom courses, made to order</h3>
+            <p>
+              Need a course on another topic? We design and produce any learning module your organisation needs,
+              built exactly like our AI Engineering and Quantum Computing courses: a structured learning path, short
+              videos with subtitles, visual guides, hands-on labs and quizzes.
+            </p>
+          </div>
+          <div class="org-card">
+            <div class="org-icon" aria-hidden="true">03</div>
+            <h3>Hosted and supported for you</h3>
+            <p>
+              We host your course on a secure, branded learning platform with sign-in, learning plans and progress
+              tracking, and payments if you sell it. We keep it running and keep the content current, so you get the
+              full service from first idea to live course.
+            </p>
+          </div>
         </div>
-        <div class="org-box">
-          <div><strong>Training enquiries</strong><a href="mailto:training@vallabhasystems.com?subject=Team%20training%20enquiry">training@vallabhasystems.com</a></div>
-          <div><strong>AI consultancy</strong><a href="https://consultancy.vallabhasystems.com/">consultancy.vallabhasystems.com</a></div>
-          <div><strong>Company</strong><a href="https://vallabhasystems.com/">Vallabha Systems Limited</a></div>
+        <div class="org-foot">
+          <ul class="org-list">
+            <li>Curriculum design</li><li>Video production</li><li>Hands-on labs</li><li>Quizzes and certificates</li>
+            <li>Learning platform</li><li>Hosting and maintenance</li>
+          </ul>
+          <div class="org-box">
+            <div><strong>Training enquiries</strong><a href="mailto:training@vallabhasystems.com?subject=Corporate%20training%20enquiry">training@vallabhasystems.com</a></div>
+            <div><strong>AI consultancy</strong><a href="https://consultancy.vallabhasystems.com/">consultancy.vallabhasystems.com</a></div>
+          </div>
+        </div>
+        <p class="org-note">
+          Ready to apply AI in your own systems as well? Our <a href="https://consultancy.vallabhasystems.com/">consultancy</a>
+          designs, builds and evaluates agentic AI solutions with your team, from the first assessment to production.
+        </p>
+        <div class="actions org-actions">
+          <a class="btn" href="mailto:training@vallabhasystems.com?subject=Corporate%20training%20enquiry">Talk to us about your team &rarr;</a>
         </div>
       </div>
     </section>
