@@ -138,6 +138,11 @@
     .course.quantum .modules li::before { color: var(--teal); }
     .modules li small { margin-left: auto; padding-left: 0.5rem; color: var(--gray); font-size: 0.78rem; white-space: nowrap; }
     .course .note { font-size: 0.88rem; color: var(--gray); margin-bottom: 1.5rem; }
+    .facts { list-style: none; margin-bottom: 1.75rem; display: grid; gap: 0.55rem; }
+    .facts li { position: relative; padding-left: 1.2rem; font-size: 0.9rem; color: var(--gray); line-height: 1.55; }
+    .facts li::before { content: ""; position: absolute; left: 0; top: 0.55em; width: 7px; height: 7px; border-radius: 50%; background: var(--cyan); }
+    .course.quantum .facts li::before { background: var(--teal); }
+    .facts b { color: var(--navy); }
     .course .cta { margin-top: auto; display: flex; flex-wrap: wrap; gap: 0.75rem; }
 
     /* ── Comparison ── */
@@ -219,6 +224,7 @@
         <li class="hide-sm"><a href="#compare">Which course?</a></li>
         <li><a href="#instructor">Instructor</a></li>
         <li><a href="#organisations">For teams</a></li>
+        <li class="hide-sm"><a href="https://consultancy.vallabhasystems.com/">Consultancy</a></li>
         <li class="keep"><a href="https://vallabhasystems.com/">Company</a></li>
       </ul>
     </div>
@@ -245,12 +251,12 @@
         <div class="hero-paths">
           <a class="hero-path" href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">
             <div class="num">AI</div>
-            <div><strong>AI Engineering</strong><span class="sub">From prompt to production &middot; open now</span></div>
+            <div><strong>AI Engineering</strong><span class="sub">From prompt to production &middot; free to try</span></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
           <a class="hero-path" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">
             <div class="num">Q</div>
-            <div><strong>Quantum Computing</strong><span class="sub">From zero to qubits &middot; coming in 2027</span></div>
+            <div><strong>Quantum Computing</strong><span class="sub">From zero to qubits &middot; ready, in review</span></div>
             <span class="arrow" aria-hidden="true">&rarr;</span>
           </a>
         </div>
@@ -298,9 +304,15 @@
               <li>AI Evals, Observability &amp; Monitoring <small>Measure</small></li>
               <li>AI Security &amp; Safety <small>Protect</small></li>
             </ol>
-            <p class="note">Modules 1 to 3 are open to try now. Modules 4 to 8 open with the full course.</p>
+            <ul class="facts">
+              <li><b>18 hands-on lab videos</b> walk you through the labs on a real computer.</li>
+              <li><b>Paths for four roles:</b> Associate, Developer, Architect and Forward Deployed Engineer. Every role can take every lesson.</li>
+              <li><b>Modules 1 to 3 are free to try now</b>, with no payment and no card.</li>
+              <li><b>Full course: one payment</b>, not a subscription: &euro;48, &pound;40, &#8377;4,750 or $50, taxes included. Payment opens soon.</li>
+            </ul>
             <div class="cta">
-              <a class="btn" href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">Start learning &rarr;</a>
+              <a class="btn" href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">Try it free &rarr;</a>
+              <a class="btn outline" href="https://p2p.vallabhasystems.com/" target="_blank" rel="noopener">Watch the introduction (4:45)</a>
             </div>
           </article>
 
@@ -308,7 +320,7 @@
           <article class="course quantum">
             <div class="course-head">
               <span class="tag">Quantum Computing</span>
-              <span class="status soon">Coming in 2027</span>
+              <span class="status soon">Ready, in review</span>
             </div>
             <h3>From Zero to Qubits</h3>
             <div class="subtitle">Quantum computing for engineers who start from the beginning</div>
@@ -334,9 +346,15 @@
               <li>Simulation, Optimisation and Machine Learning</li>
               <li>Quantum-Safe Security, Networks, Sensing and Your Next Step</li>
             </ol>
-            <p class="note">The course opens in 2027. On the course site you can ask to be told when it opens.</p>
+            <ul class="facts">
+              <li><b>Every module</b> has short videos, pages with small experiments, a hands-on lab, a quiz and expert pointers.</li>
+              <li><b>No quantum computer needed:</b> all labs run on a simulator in your browser.</li>
+              <li><b>The course is ready.</b> Quantum computing is a very new topic, so every lesson is reviewed with care before the course opens.</li>
+              <li><b>Want to know when it opens?</b> Ask on the course site and we will write to you.</li>
+            </ul>
             <div class="cta">
-              <a class="btn outline" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">See the course &rarr;</a>
+              <a class="btn" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">See the course &rarr;</a>
+              <a class="btn outline" href="https://qubits.vallabhasystems.com/" target="_blank" rel="noopener">Watch the introduction (1:48)</a>
             </div>
           </article>
         </div>
@@ -358,9 +376,11 @@
               <tr><th scope="row">Who it is for</th><td>Software engineers moving into AI Engineering</td><td>Engineers who start from zero</td></tr>
               <tr><th scope="row">You will learn to</th><td>Build, measure and secure AI applications: from a single prompt to agents in production</td><td>Understand how quantum computers work, write circuits and algorithms, and separate news from noise</td></tr>
               <tr><th scope="row">You need</th><td>Experience writing software</td><td>School maths and curiosity. A little Python helps; no physics needed</td></tr>
-              <tr><th scope="row">Hands-on work</th><td>A lab in your own sandbox for each module</td><td>12 labs, all run on a simulator in your browser</td></tr>
+              <tr><th scope="row">Hands-on work</th><td>A lab in your own sandbox for each module, with 18 step-by-step lab videos</td><td>12 labs, all run on a simulator in your browser</td></tr>
+              <tr><th scope="row">Paths</th><td>Four role paths: Associate, Developer, Architect and Forward Deployed Engineer</td><td>One path, from the basics to your own capstone project</td></tr>
               <tr><th scope="row">Length</th><td>8 modules, 34 lessons, about 59 hours</td><td>8 modules, 37 lessons, about 56 hours</td></tr>
-              <tr><th scope="row">Availability</th><td>Modules 1 to 3 open now; the full course opens soon</td><td>Opens in 2027</td></tr>
+              <tr><th scope="row">Availability</th><td>Modules 1 to 3 free now; payment for the full course opens soon</td><td>Ready, and in review before it opens</td></tr>
+              <tr><th scope="row">Price</th><td>One payment for the full course: &euro;48, &pound;40, &#8377;4,750 or $50, taxes included</td><td>Announced when the course opens</td></tr>
             </tbody>
           </table>
         </div>
@@ -419,9 +439,14 @@
             We run both courses for groups, with cohorts that learn together and progress reports for the
             organisation. Write to us about your team, your goals and your timeline.
           </p>
+          <p style="margin-top:1rem">
+            Ready to apply AI in your own systems? Our <a href="https://consultancy.vallabhasystems.com/" style="color:var(--cyan)">consultancy</a>
+            designs, builds and evaluates agentic AI solutions with your team, from the first assessment to production.
+          </p>
         </div>
         <div class="org-box">
           <div><strong>Training enquiries</strong><a href="mailto:training@vallabhasystems.com?subject=Team%20training%20enquiry">training@vallabhasystems.com</a></div>
+          <div><strong>AI consultancy</strong><a href="https://consultancy.vallabhasystems.com/">consultancy.vallabhasystems.com</a></div>
           <div><strong>Company</strong><a href="https://vallabhasystems.com/">Vallabha Systems Limited</a></div>
         </div>
       </div>
